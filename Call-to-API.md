@@ -5,11 +5,26 @@
 * codes should be reset on server (A previous installation could exists for a given uuid)
 * enable notification
 
+## Creates 2 methods
+* create_or_update(uuid, rid, enablenotification)
+* reset_codes(uuid)
+
 ## Second connection
 * uuid must be saved to server (if not already created by a previous installation)
 * rid must be saved (updated) to server
 * codes should be checked, all valid local codes should be saved on server, invalid local codes has to be updated on local with 'Code invalide' comment #16
 * enable notification
+
+## Creates 2 methods
+* create_or_update(uuid, rid, enablenotification, codes = state.codes)
+returns codes with
+* fullname
+* school
+* code
+or
+* invalide message
+* code
+
 
 # Current behaviour
 ## First connection
