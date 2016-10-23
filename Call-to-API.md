@@ -7,7 +7,7 @@
 
 ## Second connection
 * uuid must be saved to server (if not already created by a previous installation)
-* rid must be saved to server
+* rid must be saved (updated) to server
 * codes should be checked, all valid local codes should be saved on server, invalid local codes has to be updated on local with 'Code invalide' comment
 * enable notification
 
