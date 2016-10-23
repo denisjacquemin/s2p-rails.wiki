@@ -18,12 +18,12 @@
 ## Creates 2 methods
 * create_or_update(uuid, rid, enablenotification, codes = state.codes)
 returns codes with
-* fullname
-* school
-* code
+** fullname
+** school
+** code
 or
-* invalide message
-* code
+** invalide message
+** code
 
 
 # Current behaviour
