@@ -2,7 +2,7 @@
 ## First connection
 * uuid must be saved to server (if not already created by a previous installation)
 * rid must be saved to server
-* codes should be reset on server (A previous installation could exists for given uuid)
+* codes should be reset on server (A previous installation could exists for a given uuid)
 * enable notification
 
 ## Second connection
