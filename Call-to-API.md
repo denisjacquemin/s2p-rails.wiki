@@ -10,21 +10,23 @@
 * reset_codes(uuid)
 
 ## Second connection
-* uuid must be saved to server (if not already created by a previous installation)
+* uuid must be saved to server (if not already created by a previous installation) (issue: deleted Device object should be created on next mobile connection #18)
 * rid must be saved (updated) to server
-* codes should be checked, all valid local codes should be saved on server, invalid local codes has to be updated on local with 'Code invalide' comment #16
+* codes should be checked, all valid local codes should be saved on server, invalid local codes has to be updated on local with 'Code invalide' comment (issue: Deleted students and mobile apps #16; )
 * enable notification
 
 ## Creates 2 methods
 * create_or_update(uuid, rid, enablenotification, codes = state.codes)
 returns codes with
 ** fullname
-** school
+** school (issue: Add school information on mobile code screen #19)
 ** code
 or
 ** invalide message
 ** code
 
+# On mobile
+* Do not permit deleting a code offline (issue: Deleting student code in mobile app should be saved on the server even with not connection #17)
 
 # Current behaviour
 ## First connection
